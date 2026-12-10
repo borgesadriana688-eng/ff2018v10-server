@@ -1,0 +1,10 @@
+# Free Fire 1.16.0 (2018) Server Redirects
+192.168.1.2 connect.garena.com
+192.168.1.2 testconnect.garena.com
+192.168.1.2 connect.garenanow.com
+192.168.1.2 testconnect.garenanow.com
+192.168.1.2 sso.garena.com
+192.168.1.2 testsso.garena.com
+192.168.1.2 version.common.freefiremobile.com
+192.168.1.2 100067.connect.garena.com
+192.168.1.2 freefiremobile-a.akamaihd.net

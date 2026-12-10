@@ -1,0 +1,7 @@
+{
+  "serverUrl": "http://192.168.1.2:3000",
+  "CDNAddr": "http://192.168.1.2:3000/cdn/",
+  "verAddr": "http://192.168.1.2:3000/live/",
+  "skipVersionCheck": true,
+  "skipResourceDownload": true
+}

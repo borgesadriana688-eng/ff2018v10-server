@@ -1,0 +1,11 @@
+{
+  "guest_account_info": {
+    "com.garena.msdk.token": "{\"authToken\": \"ff2018_guest_token\", \"tokenProvider\": 8, \"refreshToken\": \"ff2018_refresh_token\", \"openId\": \"100000001\", \"expiryTimestamp\": 2147483647, \"lastInspectTime\": 2147483647}",
+    "com.garena.msdk.guest_token": "{\"authToken\": \"ff2018_guest_token\", \"tokenProvider\": 8, \"refreshToken\": \"ff2018_refresh_token\", \"openId\": \"100000001\", \"expiryTimestamp\": 2147483647, \"lastInspectTime\": 2147483647}",
+    "com.garena.msdk.guest_uid": "100000001",
+    "com.garena.msdk.guest_password": "ff2018_guest_password",
+    "com.garena.msdk.guest_uid_sandbox": "100000001",
+    "com.garena.msdk.guest_password_sandbox": "ff2018_guest_password",
+    "com.garena.msdk.guest_token_sandbox": "{\"authToken\": \"ff2018_guest_token\", \"tokenProvider\": 8, \"refreshToken\": \"ff2018_refresh_token\", \"openId\": \"100000001\", \"expiryTimestamp\": 2147483647, \"lastInspectTime\": 2147483647}"
+  }
+}

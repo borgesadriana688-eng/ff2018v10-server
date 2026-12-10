@@ -1,0 +1,11 @@
+services:
+  ff2018:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "53:53/udp"      # DNS interno (redireciona dominios do jogo)
+      - "80:80/tcp"      # HTTP version check + CDN + OAuth plano
+      - "443:443/tcp"    # HTTPS Garena MSDK (cert.pem/key.pem)
+      - "3000:3000/tcp"  # protocolo principal (protobuf/JSON) + ver.php
+      - "10010:10010/tcp" # lobby TCP, presenca e matchmaking
+      - "10100:10100/udp" # partida (ilha + Bermuda)
