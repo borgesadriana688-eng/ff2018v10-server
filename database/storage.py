@@ -194,7 +194,7 @@ class PlayerDatabase:
         self.players = {}
         self.create_account(
             account_id=100000001,
-            nickname="SMOKEY-DEV",
+            nickname="Bryan-dev",
             open_id="guest_default"
         )
         self.next_account_id = max(int(self.next_account_id or 100000001), 100000002)
@@ -210,7 +210,7 @@ class PlayerDatabase:
             self.next_account_id = int(account_id) + 1
 
         if not nickname:
-            nickname = "SMOKEY-DEV" if int(account_id) == 100000001 else f"Survivor_{int(account_id) % 10000}"
+            nickname = "Bryan-dev" if int(account_id) == 100000001 else f"Survivor_{int(account_id) % 10000}"
 
         now = int(time.time())
         catalog_items = load_all_catalog_item_ids()

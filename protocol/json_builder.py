@@ -180,7 +180,7 @@ def build_login_res_json(account: dict, host_ip: str = "192.168.1.2") -> dict:
         "account_type": 1,
         "region": region,
         "noti_region": region,
-        "nickname": str(account.get("nickname", "SMOKEY-DEV")),
+        "nickname": str(account.get("nickname", "Bryan-dev")),
         "create_at": int(account.get("created_at", now - 86400 * 30)),
         "level": int(account.get("level", 25)),
         "exp": int(account.get("exp", 60000)),
@@ -208,7 +208,7 @@ def build_platform_profile_res_json(account: dict) -> dict:
     return {
         "external_id": str(account.get("account_id", 100000001)),
         "external_type": 1,
-        "external_name": str(account.get("nickname", "SMOKEY-DEV")),
+        "external_name": str(account.get("nickname", "Bryan-dev")),
         "external_icon": "",
     }
 
@@ -294,9 +294,9 @@ def build_account_info_with_presence_json(account: dict) -> dict:
     return {
         "account_id": int(account.get("account_id", 100000001)),
         "account_type": 1,
-        "nickname": str(account.get("nickname", "SMOKEY-DEV")),
+        "nickname": str(account.get("nickname", "Bryan-dev")),
         "external_id": str(account.get("account_id", 100000001)),
-        "external_name": str(account.get("nickname", "SMOKEY-DEV")),
+        "external_name": str(account.get("nickname", "Bryan-dev")),
         "external_type": 1,
         "portrait": "",
         "level": int(account.get("level", 25)),
@@ -359,7 +359,7 @@ def build_static_json_response(opcode: int, account: dict) -> dict:
         return {
             "ranking": 0,
             "account_id": int(account.get("account_id", 100000001)),
-            "nickname": str(account.get("nickname", "SMOKEY-DEV")),
+            "nickname": str(account.get("nickname", "Bryan-dev")),
             "wins": 0,
             "win_ratio": 0.0,
             "kills": 0,

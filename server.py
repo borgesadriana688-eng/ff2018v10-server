@@ -430,7 +430,7 @@ class FF2018RequestHandler(BaseHTTPRequestHandler):
         # 6b. User Info: /oauth/user/info/get
         if "user/info" in low_path:
             resp = {
-                "nickname": "SMOKEY-DEV",
+                "nickname": "Bryan-dev",
                 "icon": "",
                 "gender": 1,
                 "open_id": "100000001",
@@ -779,10 +779,10 @@ class FF2018RequestHandler(BaseHTTPRequestHandler):
             if action_name.lower() == "getplatformprofile" or endpoint == "8":
                 if is_json:
                     self._send_json(build_platform_profile_res_json(account))
-                    print(f"[HTTP] --> 200 OK JSON (PlatformProfile: '{account.get('nickname', 'SMOKEY-DEV')}')")
+                    print(f"[HTTP] --> 200 OK JSON (PlatformProfile: '{account.get('nickname', 'Bryan-dev')}')")
                 else:
                     self._send_protobuf(build_platform_profile_res(account))
-                    print(f"[HTTP] --> 200 OK PROTOBUF (PlatformProfile: '{account.get('nickname', 'SMOKEY-DEV')}')")
+                    print(f"[HTTP] --> 200 OK PROTOBUF (PlatformProfile: '{account.get('nickname', 'Bryan-dev')}')")
                 return
 
             # ------------------------------------------------------------------

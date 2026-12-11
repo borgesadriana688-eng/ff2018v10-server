@@ -141,7 +141,7 @@ def build_login_res(account: dict, host_ip: str = "192.168.1.2") -> bytes:
     """
     now = int(time.time())
     account_id = account.get("account_id", 100000001)
-    nickname = account.get("nickname", "SMOKEY-DEV")
+    nickname = account.get("nickname", "Bryan-dev")
     level = account.get("level", 20)
     exp = account.get("exp", 50000)
     coins = account.get("coins", 999999)
@@ -447,7 +447,7 @@ def build_platform_profile_res(account: dict) -> bytes:
     return b"".join([
         encode_string_field(1, str(account.get("account_id", 100000001))),
         encode_varint_field(2, 1),
-        encode_string_field(3, account.get("nickname", "SMOKEY-DEV")),
+        encode_string_field(3, account.get("nickname", "Bryan-dev")),
         encode_string_field(4, "")
     ])
 
